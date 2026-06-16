@@ -1,0 +1,126 @@
+:root {
+  --yasil: #54d154;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  color: inherit;
+}
+
+header {
+  height: 100vh;
+  background: url("../img/headerbg.jpg") center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  padding: 5px 0 10px;
+}
+
+menu {
+  padding: 0 0 5px 20px;
+}
+
+menu li {
+  padding: 0 10px;
+}
+
+menu li a {
+  display: inline-block;
+  font: 1em "Proxima Nova";
+  padding: 5px 0;
+  color: #fff;
+}
+
+#headform {
+  display: flex;
+  justify-content: center;
+}
+
+#headform input,
+#headform button {
+  border: none;
+  outline: none;
+  background: #ffffffcc;
+  color: #111;
+}
+
+#headform input {
+  padding: 6px 0 6px 15px;
+  border-radius: 15px 0 0 15px;
+}
+
+#headform button {
+  padding: 6px 10px 6px 0;
+  border-radius: 0 15px 15px 0;
+}
+
+#headform input::placeholder {
+  font: 1em "Myriad Pro";
+  color: #111111;
+}
+
+#title h1 {
+  font: bold 2em Montserrat;
+  color: #fff;
+  padding-bottom: 6vh;
+}
+
+#title a {
+  color: #fff;
+  padding: 15px 25px;
+  background-color: var(--yasil);
+  border-radius: 25px;
+  font: 1.2em "Proxima Nova";
+}
+
+#scroll {
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  padding: 6px 15px;
+  background-color: #ffffffb3;
+  border-radius: 25px;
+  font: 300 1em "Proxima Nova";
+  color: #111;
+}
+
+@media only screen and (min-width: 768px) {
+  header {
+    align-items: inherit;
+  }
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+  }
+
+  menu {
+    display: flex;
+    order: -1;
+  }
+
+  menu li a {
+    border-top: 5px solid transparent;
+  }
+
+  menu li a:hover,
+  menu li a.active {
+    font-weight: bold;
+    border-top: 5px solid var(--yasil);
+  }
+
+  #headform {
+    padding: 0 30px;
+  }
+
+  #title h1 {
+    font-size: 3.5em;
+  }
+}
