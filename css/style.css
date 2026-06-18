@@ -5,10 +5,24 @@
 * {
   margin: 0;
   padding: 0;
+  border: none;
   box-sizing: border-box;
   text-decoration: none;
   list-style: none;
   color: inherit;
+}
+
+.bgag {
+  background: #fff;
+}
+.bgyasil {
+  background: var(--yasil);
+}
+.txtyasil {
+  color: var(--yasil);
+}
+.uppercase {
+  text-transform: uppercase;
 }
 
 header {
@@ -23,11 +37,7 @@ header {
 }
 
 menu {
-  padding: 0 0 5px 20px;
-}
-
-menu li {
-  padding: 0 10px;
+  padding: 0 0 5px 0;
 }
 
 menu li a {
@@ -44,7 +54,6 @@ menu li a {
 
 #headform input,
 #headform button {
-  border: none;
   outline: none;
   background: #ffffffcc;
   color: #111;
@@ -90,6 +99,496 @@ menu li a {
   color: #111;
 }
 
+section {
+  padding: 43px 0 0 0;
+}
+
+.bgyasil h2 {
+  color: #207b20;
+}
+
+.bgyasil hr {
+  border-top: 2px solid #207b20;
+}
+
+.bgyasil h6 {
+  color: #2b9b2b;
+}
+
+.wedo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+section h2 {
+  font: 400 1.25em Montserrat;
+  letter-spacing: 4px;
+  color: #828181;
+}
+
+section hr {
+  border-top: 2px solid #828181;
+  width: 43px;
+  margin: 12px 0;
+}
+
+section h6 {
+  font: 1em "Myriad Pro";
+  color: #b7b3b3;
+  width: 80%;
+}
+
+.row {
+  padding: 48px 0;
+}
+
+.col33 {
+  padding: 24px 0;
+}
+
+.col33 i {
+  width: 142px;
+  height: 142px;
+  font-size: 75px;
+  background-color: #e1f3e1;
+  border-radius: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.col33 h3 {
+  font: bold 1.5em "Proxima Nova";
+  color: #828181;
+  padding-top: 27px;
+}
+
+.col33 p {
+  width: 80%;
+  margin: auto;
+  font: 1em Montserrat;
+  color: #828181;
+  padding: 18px 0 25px;
+}
+
+.col33 a {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font: bold 1em "Proxima Nova";
+  color: #fff;
+}
+
+#work {
+  padding-bottom: 50px;
+}
+
+.btn3 {
+  display: flex;
+  justify-content: center;
+  margin-top: 7vh;
+}
+
+.btn3 button {
+  padding: 7px 15px;
+  font: 1em "Proxima Nova";
+  color: #2b9b2b;
+  border: 1px solid #2b9b2b;
+}
+
+.btn3 button.active {
+  background-color: #2b9b2b;
+  color: #fff;
+}
+
+#gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 55px 0;
+}
+
+.glrimg {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.glrimg img {
+  width: 80%;
+  height: auto;
+  border-radius: 3px;
+}
+
+.btn3 button:first-child {
+  border-radius: 20px 0 0 20px;
+}
+.btn3 button:last-child {
+  border-radius: 0 20px 20px 0;
+}
+
+#work a {
+  background: #2b9b2b;
+  font: 1.1em "Proxima Nova";
+  color: #fff;
+  padding: 12px 17px;
+  border-radius: 25px;
+}
+
+#testimonial {
+  padding-bottom: 40px;
+}
+
+.testi {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.center {
+  max-width: 60%;
+}
+
+.center p {
+  padding-top: 70px;
+  margin: auto;
+  font: 1em "Proxima Nova";
+  color: #444;
+}
+
+.testi button {
+  background-color: transparent;
+  color: #e0dfdf;
+  font-size: 2em;
+}
+
+.ceo {
+  display: flex;
+  justify-content: center;
+  padding: 15px 0;
+}
+
+.ceotesti {
+  text-align: left;
+  padding: 7px;
+}
+
+.ceotesti h4 {
+  font: 1em "Proxima Nova";
+  color: #444;
+}
+
+.ceotesti h5 {
+  font: bold 1em "Proxima Nova";
+  color: #ccc;
+}
+
+#client {
+  background-color: #f2f1f1;
+  padding-bottom: 40px;
+}
+
+#company {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 48px 20px;
+}
+
+.cmpimg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 155px;
+  height: 120px;
+}
+
+.cmpimg img {
+  padding: 24px 0;
+}
+
+#client a {
+  background: #dddcdc;
+  padding: 12px 19px 12px 33px;
+  border-radius: 25px;
+  font: 1.1em "Proxima Nova";
+  color: #a59d9d;
+}
+
+#team5 {
+  padding: 34px 0;
+}
+
+.tmmember {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 17px 0;
+}
+
+.tmmember img {
+  border-radius: 50%;
+}
+
+.vert {
+  width: 2px;
+  height: 77px;
+  margin: 10px auto;
+  background-color: #207b20;
+}
+
+.tmmember h3 {
+  font: 1em "Proxima Nova";
+  color: #fff;
+  padding-bottom: 10px;
+}
+
+.soc {
+  background: #c6e9c6;
+  padding: 4px 5px;
+  border-radius: 25px;
+}
+
+.fa-dribbble {
+  color: #ea4d89;
+}
+.fa-behance {
+  color: #0061ff;
+}
+.fa-twitter {
+  color: #00aced;
+}
+
+.fa-facebook {
+  color: #1d53aa;
+}
+
+.withus {
+  width: 100%;
+  padding: 25px 0;
+  text-align: center;
+  background-color: #3eba3e;
+}
+
+.withus a {
+  display: inline-block;
+  background-color: #54d154;
+  font: 300 1.2em "Proxima Nova";
+  color: #fff;
+  padding: 12px 23px;
+  border-radius: 25px;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 13px 27px -5px,
+    rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+
+.footinf {
+  background: #333;
+  padding: 20px 0;
+}
+
+.ftitem {
+  padding: 10px 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ftitem h2 {
+  font: 300 1em Montserrat;
+  letter-spacing: 3px;
+  color: #dddddd;
+}
+
+.ftitem hr {
+  width: 30px;
+  height: 2px;
+  background-color: #dcdcdc;
+  margin: 7px 0 25px 0;
+}
+
+#ftus p {
+  width: 90%;
+  font: 1em "Proxima Nova";
+  color: #ccc;
+  padding-bottom: 25px;
+}
+
+#posts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.post {
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  align-self: start;
+}
+
+.post img {
+  width: 53px;
+  height: 53px;
+  border-radius: 3px;
+}
+
+.posttxt {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  padding-left: 7px;
+}
+
+.posttxt h5 {
+  font: 1em Montserrat;
+  color: #ccc;
+  padding: 5px 0;
+}
+
+.posttxt p {
+  width: inherit;
+  font: 0.75em Montserrat;
+  color: #fff;
+  padding: 4px 7px;
+  border-radius: 3px;
+  align-self: start;
+}
+
+.bgsari {
+  background-color: #ffba00;
+}
+
+.bggoy {
+  background-color: #089dea;
+}
+
+.bgqirmizi {
+  background-color: #f34d03;
+}
+
+.contact p {
+  font: 300 0.9em "Proxima Nova";
+  color: #ccc;
+  padding: 0;
+  width: inherit;
+}
+
+.contact p:last-child {
+  padding-bottom: 25px;
+}
+
+#ftform {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+#ftform input,
+#ftform textarea {
+  background-color: #444;
+  width: 80%;
+  margin: 1px auto;
+  padding: 11px 14px;
+}
+
+#ftform input::placeholder,
+#ftform textarea::placeholder {
+  font: 1em "Proxima Nova";
+  color: #777;
+}
+
+#ftform textarea {
+  height: 130px;
+  resize: none;
+}
+
+#ftform input:first-child {
+  border-radius: 4px 4px 0 0;
+}
+
+#ftform input:last-child {
+  border-radius: 0 0 4px 4px;
+}
+
+#send {
+  background-color: #2b9b2b !important;
+  font: 0.9em "Proxima Nova";
+  color: #fff;
+}
+
+.asseenon {
+  background-color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px 0;
+}
+
+.asseenon h2 {
+  font: 700 1em Montserrat;
+  letter-spacing: 3px;
+  color: #101010;
+  padding-bottom: 7px;
+}
+
+.asseenon hr {
+  height: 2px;
+  width: 30px;
+  background-color: #101010;
+  margin: auto;
+}
+
+.asimg {
+  display: flex;
+  flex-direction: column;
+  padding: 25px 0 0 0;
+  gap: 15px;
+}
+
+.asimg img {
+  height: 47px;
+  object-fit: contain;
+}
+
+@media only screen and (min-width: 350px) {
+  .glrimg {
+    width: inherit;
+  }
+  .glrimg img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+  }
+
+  #team5 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    max-width: 620px;
+  }
+
+  #company {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+}
+
 @media only screen and (min-width: 768px) {
   header {
     align-items: inherit;
@@ -104,6 +603,11 @@ menu li a {
   menu {
     display: flex;
     order: -1;
+    padding-left: 20px;
+  }
+
+  menu li {
+    padding: 0 10px;
   }
 
   menu li a {
@@ -122,5 +626,60 @@ menu li a {
 
   #title h1 {
     font-size: 3.5em;
+  }
+
+  .row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .col33 {
+    width: 25%;
+  }
+
+  .btn3 button.active,
+  .btn3 button:hover {
+    background-color: #2b9b2b;
+    color: #fff;
+  }
+
+  #gallery {
+    max-width: 920px;
+  }
+
+  .testi {
+    gap: 40px;
+  }
+
+  .center p {
+    width: 70%;
+  }
+
+  #company {
+    max-width: 1200px;
+    margin: auto;
+    gap: 100px;
+  }
+
+  #team5 {
+    max-width: inherit;
+  }
+
+  .footinf {
+    display: flex;
+  }
+
+  .ftitem {
+    width: 33.33%;
+  }
+
+  #ftus p {
+    width: 60%;
+  }
+
+  .asimg {
+    flex-direction: row;
+    gap: 80px;
   }
 }
